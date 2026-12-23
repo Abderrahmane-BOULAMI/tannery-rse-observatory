@@ -1,0 +1,1165 @@
+{
+ "summary": {
+  "periode": "novembre 2025 à octobre 2026",
+  "releves": 220,
+  "anomalies": 6,
+  "eau_au_dela_mtd": 5,
+  "energie_au_dela_mtd": 5,
+  "valorisation_sous_cible": 5,
+  "potentiel": {
+   "eau_m3": 34534.0,
+   "energie_gj": 17560.0,
+   "co2_t": 782.2
+  },
+  "co2_total_t": 9399.2,
+  "scope3": {
+   "total_t": 3146.6,
+   "transport_t": 3146.6,
+   "matiere_t": null,
+   "anomalies": 3,
+   "couverture_physique": 0.0,
+   "couverture_monetaire": 0.0,
+   "facteurs_a_renseigner": 6,
+   "part_empreinte": 0.251
+  }
+ },
+ "tanneries": [
+  {
+   "code": "T01",
+   "nom": "Tannerie du Vercors",
+   "region": "Auvergne-Rhône-Alpes",
+   "procede": "fini",
+   "salees": false,
+   "tonnes": 2102,
+   "eau": 21.3,
+   "eau_mtd": 25.0,
+   "energie": 11.37,
+   "energie_mtd": 14.0,
+   "co2": 524,
+   "valorisation": 0.926,
+   "score": {
+    "eau": 17.3,
+    "energie": 18.3,
+    "dechets": 20.0,
+    "feuille_de_route": 20.0,
+    "donnees": 20.0,
+    "total": 95.6
+   },
+   "evolution": {
+    "eau": 0.005,
+    "energie": 0.004,
+    "co2": 0.004
+   },
+   "potentiel": {
+    "eau_m3": 0.0,
+    "energie_gj": 0.0,
+    "co2_t": 0.0
+   }
+  },
+  {
+   "code": "T02",
+   "nom": "Mégisserie de l'Ardèche",
+   "region": "Auvergne-Rhône-Alpes",
+   "procede": "fini",
+   "salees": true,
+   "tonnes": 972,
+   "eau": 29.9,
+   "eau_mtd": 28.0,
+   "energie": 16.61,
+   "energie_mtd": 14.0,
+   "co2": 766,
+   "valorisation": 0.555,
+   "score": {
+    "eau": 11.5,
+    "energie": 8.4,
+    "dechets": 13.9,
+    "feuille_de_route": 20.0,
+    "donnees": 15.0,
+    "total": 68.8
+   },
+   "evolution": {
+    "eau": -0.1,
+    "energie": 0.011,
+    "co2": 0.011
+   },
+   "potentiel": {
+    "eau_m3": 1845.0,
+    "energie_gj": 2535.0,
+    "co2_t": 116.9
+   }
+  },
+  {
+   "code": "T03",
+   "nom": "Cuirs de la Vienne",
+   "region": "Nouvelle-Aquitaine",
+   "procede": "fini",
+   "salees": false,
+   "tonnes": 3056,
+   "eau": 23.9,
+   "eau_mtd": 25.0,
+   "energie": 15.24,
+   "energie_mtd": 14.0,
+   "co2": 629,
+   "valorisation": 0.895,
+   "score": {
+    "eau": 14.5,
+    "energie": 11.0,
+    "dechets": 20.0,
+    "feuille_de_route": 20.0,
+    "donnees": 15.0,
+    "total": 80.5
+   },
+   "evolution": {
+    "eau": 0.022,
+    "energie": 0.015,
+    "co2": 0.015
+   },
+   "potentiel": {
+    "eau_m3": 0.0,
+    "energie_gj": 3794.0,
+    "co2_t": 156.6
+   }
+  },
+  {
+   "code": "T04",
+   "nom": "Tannerie des Deux Rives",
+   "region": "Grand Est",
+   "procede": "wet_blue",
+   "salees": true,
+   "tonnes": 3956,
+   "eau": 23.3,
+   "eau_mtd": 18.0,
+   "energie": 4.04,
+   "energie_mtd": 3.0,
+   "co2": 189,
+   "valorisation": 0.598,
+   "score": {
+    "eau": 5.5,
+    "energie": 4.1,
+    "dechets": 15.0,
+    "feuille_de_route": 0.0,
+    "donnees": 20.0,
+    "total": 44.5
+   },
+   "evolution": {
+    "eau": -0.017,
+    "energie": -0.06,
+    "co2": -0.06
+   },
+   "potentiel": {
+    "eau_m3": 21019.0,
+    "energie_gj": 4107.0,
+    "co2_t": 192.1
+   }
+  },
+  {
+   "code": "T05",
+   "nom": "Cuirs du Tarn",
+   "region": "Occitanie",
+   "procede": "fini",
+   "salees": true,
+   "tonnes": 1520,
+   "eau": 30.9,
+   "eau_mtd": 28.0,
+   "energie": 11.93,
+   "energie_mtd": 14.0,
+   "co2": 528,
+   "valorisation": 0.741,
+   "score": {
+    "eau": 10.6,
+    "energie": 17.3,
+    "dechets": 18.5,
+    "feuille_de_route": 20.0,
+    "donnees": 15.0,
+    "total": 81.4
+   },
+   "evolution": {
+    "eau": -0.02,
+    "energie": -0.088,
+    "co2": -0.088
+   },
+   "potentiel": {
+    "eau_m3": 4383.0,
+    "energie_gj": 0.0,
+    "co2_t": 0.0
+   }
+  },
+  {
+   "code": "T06",
+   "nom": "Tannerie de la Loire",
+   "region": "Pays de la Loire",
+   "procede": "fini",
+   "salees": false,
+   "tonnes": 2087,
+   "eau": 19.6,
+   "eau_mtd": 25.0,
+   "energie": 10.6,
+   "energie_mtd": 14.0,
+   "co2": 450,
+   "valorisation": 0.948,
+   "score": {
+    "eau": 19.1,
+    "energie": 19.8,
+    "dechets": 20.0,
+    "feuille_de_route": 20.0,
+    "donnees": 15.0,
+    "total": 93.9
+   },
+   "evolution": {
+    "eau": -0.002,
+    "energie": -0.027,
+    "co2": -0.027
+   },
+   "potentiel": {
+    "eau_m3": 0.0,
+    "energie_gj": 0.0,
+    "co2_t": 0.0
+   }
+  },
+  {
+   "code": "T07",
+   "nom": "Peausserie du Jura",
+   "region": "Bourgogne-Franche-Comté",
+   "procede": "wet_blue",
+   "salees": false,
+   "tonnes": 1813,
+   "eau": 13.4,
+   "eau_mtd": 15.0,
+   "energie": 3.56,
+   "energie_mtd": 3.0,
+   "co2": 148,
+   "valorisation": 0.695,
+   "score": {
+    "eau": 16.1,
+    "energie": 8.4,
+    "dechets": 17.4,
+    "feuille_de_route": 20.0,
+    "donnees": 20.0,
+    "total": 81.9
+   },
+   "evolution": {
+    "eau": 0.003,
+    "energie": -0.037,
+    "co2": -0.037
+   },
+   "potentiel": {
+    "eau_m3": 0.0,
+    "energie_gj": 1013.0,
+    "co2_t": 42.3
+   }
+  },
+  {
+   "code": "T08",
+   "nom": "Tannerie Normande",
+   "region": "Normandie",
+   "procede": "fini",
+   "salees": false,
+   "tonnes": 1391,
+   "eau": 29.1,
+   "eau_mtd": 25.0,
+   "energie": 18.39,
+   "energie_mtd": 14.0,
+   "co2": 826,
+   "valorisation": 0.503,
+   "score": {
+    "eau": 9.0,
+    "energie": 5.0,
+    "dechets": 12.6,
+    "feuille_de_route": 10.0,
+    "donnees": 20.0,
+    "total": 56.6
+   },
+   "evolution": {
+    "eau": -0.162,
+    "energie": -0.023,
+    "co2": -0.023
+   },
+   "potentiel": {
+    "eau_m3": 5636.0,
+    "energie_gj": 6111.0,
+    "co2_t": 274.3
+   }
+  },
+  {
+   "code": "T09",
+   "nom": "Cuirs de Provence",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "procede": "fini",
+   "salees": true,
+   "tonnes": 911,
+   "eau": 29.8,
+   "eau_mtd": 28.0,
+   "energie": 13.38,
+   "energie_mtd": 14.0,
+   "co2": 528,
+   "valorisation": 0.808,
+   "score": {
+    "eau": 11.6,
+    "energie": 14.5,
+    "dechets": 20.0,
+    "feuille_de_route": 0.0,
+    "donnees": 15.0,
+    "total": 61.1
+   },
+   "evolution": {
+    "eau": 0.009,
+    "energie": -0.012,
+    "co2": -0.012
+   },
+   "potentiel": {
+    "eau_m3": 1651.0,
+    "energie_gj": 0.0,
+    "co2_t": 0.0
+   }
+  },
+  {
+   "code": "T10",
+   "nom": "Tannerie du Limousin",
+   "region": "Nouvelle-Aquitaine",
+   "procede": "fini",
+   "salees": false,
+   "tonnes": 2611,
+   "eau": 18.6,
+   "eau_mtd": 25.0,
+   "energie": 12.13,
+   "energie_mtd": 14.0,
+   "co2": 477,
+   "valorisation": 0.901,
+   "score": {
+    "eau": 20.0,
+    "energie": 16.9,
+    "dechets": 20.0,
+    "feuille_de_route": 20.0,
+    "donnees": 15.0,
+    "total": 91.9
+   },
+   "evolution": {
+    "eau": -0.005,
+    "energie": -0.021,
+    "co2": -0.021
+   },
+   "potentiel": {
+    "eau_m3": 0.0,
+    "energie_gj": 0.0,
+    "co2_t": 0.0
+   }
+  }
+ ],
+ "mensuel": [
+  {
+   "mois": "2025-01-01",
+   "eau": 24.9,
+   "energie": 14.39
+  },
+  {
+   "mois": "2025-02-01",
+   "eau": 24.39,
+   "energie": 14.4
+  },
+  {
+   "mois": "2025-03-01",
+   "eau": 25.11,
+   "energie": 13.2
+  },
+  {
+   "mois": "2025-04-01",
+   "eau": 25.05,
+   "energie": 12.84
+  },
+  {
+   "mois": "2025-05-01",
+   "eau": 24.39,
+   "energie": 13.47
+  },
+  {
+   "mois": "2025-06-01",
+   "eau": 24.85,
+   "energie": 13.05
+  },
+  {
+   "mois": "2025-07-01",
+   "eau": 26.55,
+   "energie": 13.49
+  },
+  {
+   "mois": "2025-08-01",
+   "eau": 24.64,
+   "energie": 13.41
+  },
+  {
+   "mois": "2025-09-01",
+   "eau": 24.14,
+   "energie": 13.02
+  },
+  {
+   "mois": "2025-10-01",
+   "eau": 24.41,
+   "energie": 13.19
+  },
+  {
+   "mois": "2025-11-01",
+   "eau": 23.82,
+   "energie": 13.17
+  },
+  {
+   "mois": "2025-12-01",
+   "eau": 23.56,
+   "energie": 14.18
+  },
+  {
+   "mois": "2026-01-01",
+   "eau": 24.43,
+   "energie": 14.65
+  },
+  {
+   "mois": "2026-02-01",
+   "eau": 23.95,
+   "energie": 14.2
+  },
+  {
+   "mois": "2026-03-01",
+   "eau": 23.39,
+   "energie": 13.15
+  },
+  {
+   "mois": "2026-04-01",
+   "eau": 23.65,
+   "energie": 13.31
+  },
+  {
+   "mois": "2026-05-01",
+   "eau": 24.11,
+   "energie": 13.32
+  },
+  {
+   "mois": "2026-06-01",
+   "eau": 24.19,
+   "energie": 12.89
+  },
+  {
+   "mois": "2026-07-01",
+   "eau": 24.37,
+   "energie": 12.83
+  },
+  {
+   "mois": "2026-08-01",
+   "eau": 24.0,
+   "energie": 13.03
+  },
+  {
+   "mois": "2026-09-01",
+   "eau": 23.96,
+   "energie": 13.16
+  },
+  {
+   "mois": "2026-10-01",
+   "eau": 24.02,
+   "energie": 12.95
+  }
+ ],
+ "groupes": [
+  {
+   "theme": "eau",
+   "referente": "T10",
+   "membres": [
+    "T04",
+    "T08",
+    "T05",
+    "T02",
+    "T09"
+   ],
+   "leviers": "Lavages par lots et bains courts (MTD 4), recyclage des bains, comptage par atelier"
+  },
+  {
+   "theme": "energie",
+   "referente": "T06",
+   "membres": [
+    "T04",
+    "T08",
+    "T02",
+    "T07",
+    "T03"
+   ],
+   "leviers": "Bains courts (MTD 27), récupération de chaleur au séchage, isolation des réseaux d'eau chaude"
+  },
+  {
+   "theme": "dechets",
+   "referente": "T06",
+   "membres": [
+    "T08",
+    "T02",
+    "T04",
+    "T07",
+    "T05"
+   ],
+   "leviers": "Valorisation des refentes et dérayures, refendage en tripe (MTD 21 à 23), récupération du chrome"
+  }
+ ],
+ "anomalies": [
+  {
+   "tannerie": "T09",
+   "mois": "2025-05-01",
+   "type": "DOUBLON",
+   "detail": "Relevé saisi deux fois"
+  },
+  {
+   "tannerie": "T05",
+   "mois": "2026-04-01",
+   "type": "TONNAGE_NUL",
+   "detail": "Tonnage nul : intensités incalculables"
+  },
+  {
+   "tannerie": "T03",
+   "mois": "2025-04-01",
+   "type": "EAU_LITRES",
+   "detail": "Volume d'eau hors d'échelle, probablement saisi en litres"
+  },
+  {
+   "tannerie": "T06",
+   "mois": "2026-01-01",
+   "type": "GAZ_MWH",
+   "detail": "Consommation de gaz hors d'échelle, probablement saisie en MWh"
+  },
+  {
+   "tannerie": "T02",
+   "mois": "2026-03-01",
+   "type": "VALORISE_SUP",
+   "detail": "Déchets valorisés supérieurs aux déchets"
+  },
+  {
+   "tannerie": "T10",
+   "mois": "2025-07-01",
+   "type": "MOIS_MANQUANT",
+   "detail": "Aucun relevé ce mois-ci"
+  }
+ ],
+ "actions": [
+  {
+   "tannerie": "T02",
+   "theme": "eau",
+   "action": "Lavages par lots au lieu de lavages en continu (MTD 4a)",
+   "echeance": "2025-09-30",
+   "realisee_le": "2025-09-15",
+   "gain_attendu": 0.15,
+   "statut": "Réalisée à l'échéance"
+  },
+  {
+   "tannerie": "T04",
+   "theme": "energie",
+   "action": "Bains courts en tannage et retannage (MTD 27)",
+   "echeance": "2026-03-31",
+   "realisee_le": "2026-04-20",
+   "gain_attendu": 0.12,
+   "statut": "Réalisée en retard"
+  },
+  {
+   "tannerie": "T04",
+   "theme": "eau",
+   "action": "Recyclage des bains de chaulage",
+   "echeance": "2026-06-30",
+   "realisee_le": "",
+   "gain_attendu": 0.1,
+   "statut": "Échue, non réalisée"
+  },
+  {
+   "tannerie": "T08",
+   "theme": "eau",
+   "action": "Compteurs d'eau par atelier et lavages par lots",
+   "echeance": "2025-12-31",
+   "realisee_le": "2025-11-30",
+   "gain_attendu": 0.18,
+   "statut": "Réalisée à l'échéance"
+  },
+  {
+   "tannerie": "T08",
+   "theme": "dechets",
+   "action": "Valorisation des refentes et dérayures (MTD 21-23)",
+   "echeance": "2026-05-31",
+   "realisee_le": "",
+   "gain_attendu": 0.0,
+   "statut": "Échue, non réalisée"
+  },
+  {
+   "tannerie": "T05",
+   "theme": "energie",
+   "action": "Récupération de chaleur sur le séchage",
+   "echeance": "2026-02-28",
+   "realisee_le": "2026-02-10",
+   "gain_attendu": 0.08,
+   "statut": "Réalisée à l'échéance"
+  },
+  {
+   "tannerie": "T07",
+   "theme": "energie",
+   "action": "Isolation des réseaux d'eau chaude",
+   "echeance": "2026-04-30",
+   "realisee_le": "2026-04-30",
+   "gain_attendu": 0.06,
+   "statut": "Réalisée à l'échéance"
+  },
+  {
+   "tannerie": "T01",
+   "theme": "dechets",
+   "action": "Tri des chutes de cuir fini pour recyclage",
+   "echeance": "2025-06-30",
+   "realisee_le": "2025-06-15",
+   "gain_attendu": 0.0,
+   "statut": "Réalisée à l'échéance"
+  },
+  {
+   "tannerie": "T09",
+   "theme": "eau",
+   "action": "Réutilisation des eaux de rinçage",
+   "echeance": "2026-09-30",
+   "realisee_le": "",
+   "gain_attendu": 0.1,
+   "statut": "Échue, non réalisée"
+  },
+  {
+   "tannerie": "T03",
+   "theme": "energie",
+   "action": "Variateurs sur les pompes et ventilateurs",
+   "echeance": "2026-12-31",
+   "realisee_le": "",
+   "gain_attendu": 0.05,
+   "statut": "À venir"
+  }
+ ],
+ "sources": [
+  {
+   "cle": "MTD4",
+   "libelle": "Eau : 16 à 25 m3/t (peaux fraîches, jusqu'au cuir fini)",
+   "reference": "Décision 2013/84/UE, MTD 4, tableau 1"
+  },
+  {
+   "cle": "MTD27",
+   "libelle": "Énergie : moins de 14 GJ/t (jusqu'au cuir fini), moins de 3 GJ/t (wet blue)",
+   "reference": "Décision 2013/84/UE, MTD 27, tableau 6"
+  },
+  {
+   "cle": "MTD21-25",
+   "libelle": "Déchets : valorisation des sous-produits, refentes, chrome",
+   "reference": "Décision 2013/84/UE, MTD 21 à 25"
+  },
+  {
+   "cle": "GAZ",
+   "libelle": "Gaz naturel 0,215 kgCO2e/kWh PCS",
+   "reference": "Nos Gestes Climat, intensité carbone du gaz, mix 2022"
+  },
+  {
+   "cle": "ELEC",
+   "libelle": "Électricité France 30,2 gCO2e/kWh (cycle de vie)",
+   "reference": "RTE, Bilan électrique 2024, Les émissions"
+  },
+  {
+   "cle": "TRANSPORT",
+   "libelle": "Transport amont : route 0,3 ; rail 0,004 ; maritime 0,02 ; air au moins 1,7 kgCO2e/t.km",
+   "reference": "France Invest, guide (oct. 2023), d'après la Base Carbone ADEME ; source secondaire à confirmer"
+  },
+  {
+   "cle": "ACHATS",
+   "libelle": "Peaux et produits chimiques : facteurs à renseigner (physique en kgCO2e/t, monétaire en kgCO2e/k€)",
+   "reference": "Base Carbone ADEME, via data/referentiel/facteurs_achats.csv"
+  }
+ ],
+ "scope3": {
+  "tanneries": [
+   {
+    "code": "T01",
+    "nom": "Tannerie du Vercors",
+    "matiere_t": null,
+    "transport_t": 452.031,
+    "scope3_t": 452.031,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 3428801.0,
+    "peaux_t": 2101.8,
+    "scope3_kg_t": 215.068,
+    "scope12_t": 1100.832,
+    "part_empreinte": 0.291
+   },
+   {
+    "code": "T02",
+    "nom": "Mégisserie de l'Ardèche",
+    "matiere_t": null,
+    "transport_t": 148.112,
+    "scope3_t": 148.112,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 1727681.0,
+    "peaux_t": 972.2,
+    "scope3_kg_t": 152.347,
+    "scope12_t": 744.322,
+    "part_empreinte": 0.166
+   },
+   {
+    "code": "T03",
+    "nom": "Cuirs de la Vienne",
+    "matiere_t": null,
+    "transport_t": 263.501,
+    "scope3_t": 263.501,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 5102925.0,
+    "peaux_t": 3056.0,
+    "scope3_kg_t": 86.224,
+    "scope12_t": 1922.173,
+    "part_empreinte": 0.121
+   },
+   {
+    "code": "T04",
+    "nom": "Tannerie des Deux Rives",
+    "matiere_t": null,
+    "transport_t": 537.017,
+    "scope3_t": 537.017,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 6019910.0,
+    "peaux_t": 3956.3,
+    "scope3_kg_t": 135.737,
+    "scope12_t": 747.273,
+    "part_empreinte": 0.418
+   },
+   {
+    "code": "T05",
+    "nom": "Cuirs du Tarn",
+    "matiere_t": null,
+    "transport_t": 358.587,
+    "scope3_t": 358.587,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 2697495.0,
+    "peaux_t": 1519.5,
+    "scope3_kg_t": 235.99,
+    "scope12_t": 801.767,
+    "part_empreinte": 0.309
+   },
+   {
+    "code": "T06",
+    "nom": "Tannerie de la Loire",
+    "matiere_t": null,
+    "transport_t": 397.003,
+    "scope3_t": 397.003,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 3482281.0,
+    "peaux_t": 2087.3,
+    "scope3_kg_t": 190.2,
+    "scope12_t": 939.676,
+    "part_empreinte": 0.297
+   },
+   {
+    "code": "T07",
+    "nom": "Peausserie du Jura",
+    "matiere_t": null,
+    "transport_t": 228.851,
+    "scope3_t": 228.851,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 2754725.0,
+    "peaux_t": 1812.7,
+    "scope3_kg_t": 126.248,
+    "scope12_t": 269.177,
+    "part_empreinte": 0.46
+   },
+   {
+    "code": "T08",
+    "nom": "Tannerie Normande",
+    "matiere_t": null,
+    "transport_t": 116.114,
+    "scope3_t": 116.114,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 2353635.0,
+    "peaux_t": 1390.8,
+    "scope3_kg_t": 83.487,
+    "scope12_t": 1148.425,
+    "part_empreinte": 0.092
+   },
+   {
+    "code": "T09",
+    "nom": "Cuirs de Provence",
+    "matiere_t": null,
+    "transport_t": 168.101,
+    "scope3_t": 168.101,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 1550348.0,
+    "peaux_t": 911.4,
+    "scope3_kg_t": 184.443,
+    "scope12_t": 480.799,
+    "part_empreinte": 0.259
+   },
+   {
+    "code": "T10",
+    "nom": "Tannerie du Limousin",
+    "matiere_t": null,
+    "transport_t": 477.286,
+    "scope3_t": 477.286,
+    "couv_phys": 0.0,
+    "couv_mone": 0.0,
+    "non_couvert": 1.0,
+    "depense_eur": 4029598.0,
+    "peaux_t": 2611.3,
+    "scope3_kg_t": 182.777,
+    "scope12_t": 1244.766,
+    "part_empreinte": 0.277
+   }
+  ],
+  "lignes": [
+   {
+    "tannerie": "T01",
+    "categorie": "chimie_finition",
+    "quantite_t": 84.67,
+    "depense_eur": 303245.0,
+    "transport_t": 16.861
+   },
+   {
+    "tannerie": "T01",
+    "categorie": "chimie_tannage",
+    "quantite_t": 257.25,
+    "depense_eur": 467251.0,
+    "transport_t": 56.845
+   },
+   {
+    "tannerie": "T01",
+    "categorie": "peaux_brutes",
+    "quantite_t": 2101.8,
+    "depense_eur": 2658305.0,
+    "transport_t": 378.324
+   },
+   {
+    "tannerie": "T02",
+    "categorie": "chimie_finition",
+    "quantite_t": 41.76,
+    "depense_eur": 146462.0,
+    "transport_t": 9.282
+   },
+   {
+    "tannerie": "T02",
+    "categorie": "chimie_tannage",
+    "quantite_t": 124.6,
+    "depense_eur": 228801.0,
+    "transport_t": 20.726
+   },
+   {
+    "tannerie": "T02",
+    "categorie": "peaux_brutes",
+    "quantite_t": 1064.0,
+    "depense_eur": 1352418.0,
+    "transport_t": 118.104
+   },
+   {
+    "tannerie": "T03",
+    "categorie": "chimie_finition",
+    "quantite_t": 123.97,
+    "depense_eur": 422179.0,
+    "transport_t": 27.783
+   },
+   {
+    "tannerie": "T03",
+    "categorie": "chimie_tannage",
+    "quantite_t": 370.4,
+    "depense_eur": 660337.0,
+    "transport_t": 70.694
+   },
+   {
+    "tannerie": "T03",
+    "categorie": "peaux_brutes",
+    "quantite_t": 3056.0,
+    "depense_eur": 4020409.0,
+    "transport_t": 165.024
+   },
+   {
+    "tannerie": "T04",
+    "categorie": "chimie_tannage",
+    "quantite_t": 486.35,
+    "depense_eur": 867413.0,
+    "transport_t": 101.824
+   },
+   {
+    "tannerie": "T04",
+    "categorie": "peaux_brutes",
+    "quantite_t": 3956.3,
+    "depense_eur": 5152497.0,
+    "transport_t": 435.193
+   },
+   {
+    "tannerie": "T05",
+    "categorie": "chimie_finition",
+    "quantite_t": 66.47,
+    "depense_eur": 222463.0,
+    "transport_t": 14.255
+   },
+   {
+    "tannerie": "T05",
+    "categorie": "chimie_tannage",
+    "quantite_t": 196.02,
+    "depense_eur": 361148.0,
+    "transport_t": 37.148
+   },
+   {
+    "tannerie": "T05",
+    "categorie": "peaux_brutes",
+    "quantite_t": 1678.6,
+    "depense_eur": 2113884.0,
+    "transport_t": 307.184
+   },
+   {
+    "tannerie": "T06",
+    "categorie": "chimie_finition",
+    "quantite_t": 90.15,
+    "depense_eur": 307717.0,
+    "transport_t": 19.246
+   },
+   {
+    "tannerie": "T06",
+    "categorie": "chimie_tannage",
+    "quantite_t": 276.24,
+    "depense_eur": 497720.0,
+    "transport_t": 71.786
+   },
+   {
+    "tannerie": "T06",
+    "categorie": "peaux_brutes",
+    "quantite_t": 2124.8,
+    "depense_eur": 2676844.0,
+    "transport_t": 305.971
+   },
+   {
+    "tannerie": "T07",
+    "categorie": "chimie_tannage",
+    "quantite_t": 216.25,
+    "depense_eur": 389677.0,
+    "transport_t": 38.517
+   },
+   {
+    "tannerie": "T07",
+    "categorie": "peaux_brutes",
+    "quantite_t": 1812.7,
+    "depense_eur": 2365048.0,
+    "transport_t": 190.334
+   },
+   {
+    "tannerie": "T08",
+    "categorie": "chimie_finition",
+    "quantite_t": 60.43,
+    "depense_eur": 212973.0,
+    "transport_t": 13.765
+   },
+   {
+    "tannerie": "T08",
+    "categorie": "chimie_tannage",
+    "quantite_t": 162.56,
+    "depense_eur": 286930.0,
+    "transport_t": 35.591
+   },
+   {
+    "tannerie": "T08",
+    "categorie": "peaux_brutes",
+    "quantite_t": 1390.8,
+    "depense_eur": 1853732.0,
+    "transport_t": 66.758
+   },
+   {
+    "tannerie": "T09",
+    "categorie": "chimie_finition",
+    "quantite_t": 35.93,
+    "depense_eur": 126568.0,
+    "transport_t": 5.668
+   },
+   {
+    "tannerie": "T09",
+    "categorie": "chimie_tannage",
+    "quantite_t": 107.63,
+    "depense_eur": 188793.0,
+    "transport_t": 31.192
+   },
+   {
+    "tannerie": "T09",
+    "categorie": "peaux_brutes",
+    "quantite_t": 911.4,
+    "depense_eur": 1234987.0,
+    "transport_t": 131.242
+   },
+   {
+    "tannerie": "T10",
+    "categorie": "chimie_finition",
+    "quantite_t": 103.73,
+    "depense_eur": 378235.0,
+    "transport_t": 22.964
+   },
+   {
+    "tannerie": "T10",
+    "categorie": "chimie_tannage",
+    "quantite_t": 311.59,
+    "depense_eur": 548197.0,
+    "transport_t": 64.306
+   },
+   {
+    "tannerie": "T10",
+    "categorie": "peaux_brutes",
+    "quantite_t": 2407.5,
+    "depense_eur": 3103166.0,
+    "transport_t": 390.015
+   }
+  ],
+  "categories": [
+   {
+    "categorie": "peaux_brutes",
+    "emis_matiere_t": null,
+    "emis_transport_t": 2488.1,
+    "depense_eur": 26531290.0,
+    "quantite_t": 20503.9,
+    "emis_total_t": 2488.1
+   },
+   {
+    "categorie": "chimie_tannage",
+    "emis_matiere_t": null,
+    "emis_transport_t": 528.6,
+    "depense_eur": 4496267.0,
+    "quantite_t": 2508.9,
+    "emis_total_t": 528.6
+   },
+   {
+    "categorie": "chimie_finition",
+    "emis_matiere_t": null,
+    "emis_transport_t": 129.8,
+    "depense_eur": 2119842.0,
+    "quantite_t": 607.1,
+    "emis_total_t": 129.8
+   }
+  ],
+  "facteurs": [
+   {
+    "categorie": "route",
+    "methode": "transport",
+    "unite": "kgCO2e/t.km",
+    "facteur": 0.3,
+    "source": "France Invest, guide (oct. 2023), citant la Base Carbone ADEME : transport routier poids lourd",
+    "version": "non précisée",
+    "annee": "non précisée",
+    "statut": "secondaire : à confirmer dans la Base Carbone"
+   },
+   {
+    "categorie": "rail",
+    "methode": "transport",
+    "unite": "kgCO2e/t.km",
+    "facteur": 0.004,
+    "source": "France Invest, guide (oct. 2023), citant la Base Carbone ADEME : transport ferroviaire",
+    "version": "non précisée",
+    "annee": "non précisée",
+    "statut": "secondaire : à confirmer dans la Base Carbone"
+   },
+   {
+    "categorie": "maritime",
+    "methode": "transport",
+    "unite": "kgCO2e/t.km",
+    "facteur": 0.02,
+    "source": "France Invest, guide (oct. 2023), citant la Base Carbone ADEME : porte-conteneurs",
+    "version": "non précisée",
+    "annee": "non précisée",
+    "statut": "secondaire : à confirmer dans la Base Carbone"
+   },
+   {
+    "categorie": "air",
+    "methode": "transport",
+    "unite": "kgCO2e/t.km",
+    "facteur": 1.7,
+    "source": "France Invest, guide (oct. 2023), citant la Base Carbone ADEME : transport aérien, valeur minimale citée",
+    "version": "non précisée",
+    "annee": "non précisée",
+    "statut": "secondaire : à confirmer dans la Base Carbone"
+   },
+   {
+    "categorie": "peaux_brutes",
+    "methode": "physique",
+    "unite": "kgCO2e/t",
+    "facteur": "",
+    "source": "",
+    "version": "",
+    "annee": "",
+    "statut": "à renseigner : Base Carbone ADEME"
+   },
+   {
+    "categorie": "peaux_brutes",
+    "methode": "monetaire",
+    "unite": "kgCO2e/k€",
+    "facteur": "",
+    "source": "",
+    "version": "",
+    "annee": "",
+    "statut": "à renseigner : Base Carbone ADEME"
+   },
+   {
+    "categorie": "chimie_tannage",
+    "methode": "physique",
+    "unite": "kgCO2e/t",
+    "facteur": "",
+    "source": "",
+    "version": "",
+    "annee": "",
+    "statut": "à renseigner : Base Carbone ADEME ou fiche fournisseur"
+   },
+   {
+    "categorie": "chimie_tannage",
+    "methode": "monetaire",
+    "unite": "kgCO2e/k€",
+    "facteur": "",
+    "source": "",
+    "version": "",
+    "annee": "",
+    "statut": "à renseigner : Base Carbone ADEME"
+   },
+   {
+    "categorie": "chimie_finition",
+    "methode": "physique",
+    "unite": "kgCO2e/t",
+    "facteur": "",
+    "source": "",
+    "version": "",
+    "annee": "",
+    "statut": "à renseigner : Base Carbone ADEME ou fiche fournisseur"
+   },
+   {
+    "categorie": "chimie_finition",
+    "methode": "monetaire",
+    "unite": "kgCO2e/k€",
+    "facteur": "",
+    "source": "",
+    "version": "",
+    "annee": "",
+    "statut": "à renseigner : Base Carbone ADEME"
+   }
+  ],
+  "anomalies": [
+   {
+    "tannerie": "T10",
+    "mois": "2026-10-01",
+    "type": "ACHAT_QTE_INVALIDE",
+    "detail": "peaux_brutes : quantité absente, nulle ou négative"
+   },
+   {
+    "tannerie": "T10",
+    "mois": "2025-05-01",
+    "type": "ACHAT_MODE_INCONNU",
+    "detail": "chimie_tannage : mode de transport inconnu"
+   },
+   {
+    "tannerie": "T06",
+    "mois": "2026-04-01",
+    "type": "ACHAT_DISTANCE_INVALIDE",
+    "detail": "peaux_brutes : distance absente ou négative"
+   }
+  ]
+ }
+}
